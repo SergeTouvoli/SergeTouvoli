@@ -72,20 +72,6 @@ It remains an important personal project for me, both as a product and as a reco
 
 ---
 
-### 🐾 Canaille
-
-Canaille is an interactive Docker Compose inspector and linter written in Go.
-
-It parses Compose files, provides an interactive terminal interface to explore services, and aims to detect configuration issues, security concerns and potentially unsafe Docker settings.
-
-I'm building Canaille while learning **Go** and improving my understanding of Docker, networking and DevOps.
-
-The project is named after my Shih Tzu, Canaille. 🐶
-
-**Stack:** Go · Bubble Tea · Lip Gloss · Docker Compose
-
----
-
 ### ⏱️ Trackr
 
 Trackr is a desktop time-tracking application written in Python.
